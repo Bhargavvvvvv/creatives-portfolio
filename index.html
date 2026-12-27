@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f3f4f4" />
+    <title>Bhargav Joshi — Photo &amp; video editor</title>
+    <meta
+      name="description"
+      content="Photo and video editing, motion graphics and media production by Bhargav Joshi in Stockholm. Explore KTH Formula Student reels, THS International Reception carousels and long-form editing."
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" href="assets/mini-dv.webp" as="image" />
+    <link rel="preload" href="assets/IMG_4992.JPG" as="image" />
+    <link
+      rel="preload"
+      href="assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="work.css" />
+    <noscript
+      ><style>
+        .filters,
+        .deck,
+        .hot,
+        .keys,
+        nav button {
+          display: none;
+        }
+        .player {
+          grid-template-rows: 1fr;
+        }
+      </style></noscript
+    >
+    <script defer src="site.js"></script>
+    <script defer src="work.js"></script>
+  </head>
+  <body id="top">
+    <svg class="defs" aria-hidden="true">
+      <defs>
+        <path
+          id="down"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          d="M12 3v17m-7-7 7 7 7-7"
+        />
+        <path
+          id="forward"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          d="M3 12h17m-7-7 7 7-7 7"
+        />
+        <path
+          id="stack"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          d="M3 3h14v14H3z M21 7v14H7"
+        />
+        <path
+          id="mail"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+          d="M2 5h20v14H2z M2 5l10 8L22 5"
+        />
+
+        <path
+          id="play"
+          fill="currentColor"
+          d="M5 3.8q0-2 1.8-1L21 11q1.6 1 0 2L6.8 21.2q-1.8 1-1.8-1Z"
+        />
+        <path id="pause" fill="currentColor" d="M5 3h5v18H5zm9 0h5v18h-5z" />
+        <path
+          id="next"
+          fill="currentColor"
+          d="M4 4.7q0-1.4 1.3-.7L17 11V4h3v16h-3v-7L5.3 20Q4 20.7 4 19.3Z"
+        />
+        <g id="sound" fill="currentColor">
+          <path d="M2 9h4l6-5v16l-6-5H2Z" />
+          <path
+            d="M15.5 8q4 4 0 8m3-11q7 7 0 14"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="1.8"
+          />
+        </g>
+        <g id="mute" fill="currentColor">
+          <path d="M2 9h4l6-5v16l-6-5H2Z" />
+          <path
+            d="M16 9l6 6m-6 0 6-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </g>
+        <path
+          id="expand"
+          d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        />
+        <path
+          id="shrink"
+          d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        />
+        <path
+          id="out"
+          d="M4 20 20 4M4 4h16v16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+        />
+        <path
+          id="cross"
+          d="M4 4l16 16M4 20 20 4"
+          stroke="currentColor"
+          stroke-width="2"
+        />
+        <path
+          id="list"
+          d="M2 5h4m3 0h13M2 12h4m3 0h13M2 19h4m3 0h13"
+          stroke="currentColor"
+          stroke-width="2"
+        />
+      </defs>
+    </svg>
+
+    <header>
+      <div class="identity">
+        <img src="assets/mark.svg" alt="" width="50" height="36" />
+        <div>
+          <h1>Bhargav Joshi</h1>
+          <p>Photo &amp; video editor<span>Media production</span></p>
+        </div>
+      </div>
+      <nav>
+        <a
+          href="#work"
+          class="work-link"
+          aria-label="Selected work, 12 projects"
+        >
+          <span class="prints" aria-hidden="true"
+            ><img src="assets/work/set-1-1-print.webp" alt="" /><img
+              src="assets/work/set-6-1-print.webp"
+              alt="" /><img src="assets/work/reel-2.webp" alt=""
+          /></span>
+          <span><span class="selected">Selected </span>work</span
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#down" />
+          </svg>
+        </a>
+        <button data-panel="about" aria-haspopup="dialog">About</button>
+        <a
+          href="mailto:bhargavjoshie@gmail.com"
+          class="contact"
+          aria-label="Get in touch"
+          ><span>Get in touch</span
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#mail" />
+          </svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out" /></svg
+        ></a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="player">
+        <section class="stage" aria-label="Introduction">
+          <div class="rig">
+            <div class="camera">
+              <img
+                class="body"
+                src="assets/mini-dv.webp"
+                alt="Silver MiniDV camcorder with Bhargav’s name handwritten on the battery"
+                fetchpriority="high"
+                width="1881"
+                height="836"
+                draggable="false"
+              />
+              <div class="screen">
+                <div class="poster">
+                  <img
+                    class="city"
+                    src="assets/stockholm.webp"
+                    alt=""
+                    draggable="false"
+                  />
+                  <svg
+                    class="portrait"
+                    viewBox="0 0 920 500"
+                    role="img"
+                    aria-label="Bhargav in a black cap and earphones against the Stockholm skyline"
+                  >
+                    <defs>
+                      <path
+                        id="down"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        d="M12 3v17m-7-7 7 7 7-7"
+                      />
+                      <path
+                        id="forward"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        d="M3 12h17m-7-7 7 7-7 7"
+                      />
+                      <path
+                        id="stack"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        d="M3 3h14v14H3z M21 7v14H7"
+                      />
+                      <path
+                        id="mail"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        d="M2 5h20v14H2z M2 5l10 8L22 5"
+                      />
+
+                      <clipPath id="cut">
+                        <path
+                          id="outline"
+                          d="M1 1148 46 1043Q66 989 106 983L150 965 176 960 192 936 180 903 164 884Q145 847 141 817L132 764 122 718 115 681 121 629 107 589Q42 621 35 591 32 565 64 525 96 488 134 475 159 434 226 400L280 381 301 381 357 398Q387 409 435 441 457 457 458 484L474 566Q476 611 464 664 477 666 469 699L466 728Q461 774 431 780L421 780Q394 815 409 866L418 902 430 924 437 946 462 940Q473 939 488 970L494 997 502 1004 520 1007 559 1048 612 1104Q669 1142 719 1229L719 1279 1 1279Z"
+                        />
+                      </clipPath>
+                    </defs>
+                    <g
+                      transform="translate(347 -259) scale(.765)"
+                      clip-path="url(#cut)"
+                    >
+                      <image
+                        href="assets/IMG_4992.JPG"
+                        width="720"
+                        height="1280"
+                      />
+                    </g>
+                  </svg>
+                  <div class="finder" aria-hidden="true">
+                    <span class="rec"><i></i>REC</span>
+                    <svg
+                      class="battery"
+                      viewBox="0 0 36 18"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path d="M1 2h30v14H1Zm33 4v6" />
+                      <path stroke-width="5.5" d="M7 5v8m9-8v8m9-8v8" />
+                    </svg>
+                    <span class="format">SP</span
+                    ><span class="zero">00:00:00</span>
+                  </div>
+                </div>
+                <video
+                  id="intro"
+                  src="assets/intro.mp4"
+                  playsinline
+                  preload="none"
+                  aria-label="Bhargav’s introduction with on-screen captions"
+                ></video>
+                <a
+                  class="display"
+                  aria-keyshortcuts="Space"
+                  href="assets/intro.mp4"
+                  data-command="toggle"
+                  aria-label="Play introduction"
+                >
+                  <span class="osd" role="status"></span>
+                </a>
+                <a
+                  class="error"
+                  hidden
+                  href="https://drive.google.com/file/d/1kp1vFWXH5fUlNrj6nij7ExFopHDitYzJ/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Watch on Google Drive ↗</a
+                >
+              </div>
+              <div class="keys">
+                <button
+                  data-command="prev"
+                  aria-label="Previous chapter"
+                ></button>
+                <button data-command="play" aria-label="Play"></button>
+                <button data-command="pause" aria-label="Pause"></button>
+                <button data-command="next" aria-label="Next chapter"></button>
+              </div>
+              <button
+                class="hot zoom"
+                data-command="zoom"
+                aria-label="Change viewing size"
+              ></button>
+              <button
+                class="hot rewind"
+                data-command="restart"
+                aria-label="Play from the beginning"
+              ></button>
+              <button
+                class="hot eject"
+                data-panel="chapters"
+                aria-label="Choose a chapter"
+              ></button>
+              <button
+                class="hot label"
+                data-panel="about"
+                aria-label="About Bhargav"
+              ></button>
+              <button
+                class="hot star"
+                data-command="grade"
+                aria-label="Change color treatment"
+                aria-keyshortcuts="G"
+              ></button>
+              <button
+                class="hot power"
+                data-command="reset"
+                aria-label="Return to cover"
+              ></button>
+              <a class="invitation" data-command="play" href="assets/intro.mp4">
+                <span>Play intro</span>
+                <svg
+                  viewBox="0 0 143 84"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 66C36 86 83 77 84 54C86 32 49 37 60 55C73 78 132 50 131 5"
+                  />
+                  <path d="M113 24 131 3l8 24" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <button
+            class="leave"
+            data-command="zoom"
+            aria-label="Return to camera"
+          >
+            <svg viewBox="0 0 24 24"><use href="#cross" /></svg>
+          </button>
+        </section>
+
+        <section class="deck" aria-label="Intro playback controls">
+          <div class="timeline">
+            <div class="ruler" aria-hidden="true"></div>
+            <div class="track" aria-hidden="true">
+              <div class="progress"></div>
+              <i class="needle"></i>
+            </div>
+            <input
+              type="range"
+              min="0"
+              max="26.417755"
+              step="0.01"
+              value="0"
+              aria-label="Seek introduction"
+              aria-keyshortcuts="ArrowLeft ArrowRight"
+            />
+            <div class="preview" hidden>
+              <div></div>
+              <span></span>
+            </div>
+          </div>
+          <div class="commands">
+            <div class="metadata">
+              <button
+                class="index"
+                data-panel="chapters"
+                aria-label="Choose a chapter in Intro.mp4"
+                title="Chapters"
+                aria-haspopup="dialog"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#list" />
+                </svg>
+                <span id="current">Intro.mp4</span>
+              </button>
+              <div class="readout">
+                <span id="elapsed">00:00</span>
+                <span class="slash">/</span> 00:26
+              </div>
+            </div>
+            <div class="transport">
+              <button
+                data-command="prev"
+                aria-label="Previous chapter"
+                title="Previous chapter"
+              >
+                <svg class="reverse" viewBox="0 0 24 24">
+                  <use href="#next" />
+                </svg>
+              </button>
+              <button
+                data-command="toggle"
+                aria-label="Play introduction"
+                title="Play or pause (space)"
+              >
+                <svg viewBox="0 0 24 24"><use href="#play" /></svg>
+              </button>
+              <button
+                data-command="next"
+                aria-label="Next chapter"
+                title="Next chapter"
+              >
+                <svg viewBox="0 0 24 24"><use href="#next" /></svg>
+              </button>
+            </div>
+            <div class="options">
+              <button
+                data-command="mute"
+                aria-label="Mute"
+                title="Mute or unmute (M)"
+              >
+                <svg viewBox="0 0 24 24"><use href="#sound" /></svg>
+              </button>
+              <button
+                data-command="zoom"
+                aria-label="Enlarge video"
+                title="Change viewing size (F)"
+              >
+                <svg viewBox="0 0 24 24"><use href="#expand" /></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="work" aria-labelledby="work-title">
+        <div class="work-bar">
+          <h2 id="work-title">Selected work<sup>12</sup></h2>
+          <div class="filters" role="group" aria-label="Filter work">
+            <button data-filter="all" aria-pressed="true">All</button>
+            <button data-filter="reels" aria-pressed="false">Reels</button>
+            <button data-filter="sets" aria-pressed="false">Carousels</button>
+            <button data-filter="film" aria-pressed="false">Long-form</button>
+          </div>
+          <a class="to-top" href="#top" aria-label="Back to introduction"
+            >Intro
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#down" /></svg
+          ></a>
+        </div>
+        <section class="collection" id="reels" aria-labelledby="reel-title">
+          <div class="collection-name">
+            <h3 id="reel-title">KTH Formula Student</h3>
+            <span>05 reels</span>
+          </div>
+          <div class="filmstrip">
+            <a
+              class="reel"
+              href="https://www.instagram.com/p/DeWz1CyNzl8/"
+              target="_blank"
+              rel="noopener"
+              aria-haspopup="dialog"
+              data-player="reel"
+            >
+              <span class="frame"
+                ><img
+                  loading="lazy"
+                  src="assets/work/reel-2.webp"
+                  width="540"
+                  height="960"
+                  alt=""
+                />
+                <span class="stamp"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#play" /></svg
+                  >00:17</span
+                ></span
+              >
+              <span class="caption"><strong>Campus Showrun</strong></span>
+            </a>
+            <a
+              class="reel"
+              href="https://www.instagram.com/kthformulastudent/reel/DeHhuDDNdGB/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Why Go Racing?, watch on Instagram in a new tab"
+            >
+              <span class="frame"
+                ><img
+                  loading="lazy"
+                  src="assets/work/reel-1.webp"
+                  width="540"
+                  height="960"
+                  alt=""
+                />
+                <span class="stamp"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#play" /></svg
+                  >01:08</span
+                ></span
+              >
+              <span class="caption"
+                ><strong>Why Go Racing?</strong
+                ><span class="outside"
+                  >Instagram
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#out" /></svg></span
+              ></span>
+            </a>
+            <a
+              class="reel"
+              href="https://www.instagram.com/p/DfxNy_8NIw0/"
+              target="_blank"
+              rel="noopener"
+              aria-haspopup="dialog"
+              data-player="reel"
+            >
+              <span class="frame"
+                ><img
+                  loading="lazy"
+                  src="assets/work/reel-4.webp"
+                  width="540"
+                  height="960"
+                  alt=""
+                />
+                <span class="stamp"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#play" /></svg
+                  >00:30</span
+                ></span
+              >
+              <span class="caption"><strong>LEGO Build</strong></span>
+            </a>
+            <a
+              class="reel"
+              href="https://www.instagram.com/p/DfkmPndNJDn/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Swiss Podium, watch on Instagram in a new tab"
+            >
+              <span class="frame"
+                ><img
+                  loading="lazy"
+                  src="assets/work/reel-3.webp"
+                  width="540"
+                  height="960"
+                  alt=""
+                />
+                <span class="stamp"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#play" /></svg
+                  >00:38</span
+                ></span
+              >
+              <span class="caption"
+                ><strong>Swiss Podium</strong
+                ><span class="outside"
+                  >Instagram
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#out" /></svg></span
+              ></span>
+            </a>
+            <a
+              class="reel"
+              href="https://www.instagram.com/p/Dgsm9gWt-4J/"
+              target="_blank"
+              rel="noopener"
+              aria-haspopup="dialog"
+              data-player="reel"
+            >
+              <span class="frame"
+                ><img
+                  loading="lazy"
+                  src="assets/work/reel-5.webp"
+                  width="540"
+                  height="960"
+                  alt=""
+                />
+                <span class="stamp"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#play" /></svg
+                  >00:21</span
+                ></span
+              >
+              <span class="caption"><strong>E-Car Expo</strong></span>
+            </a>
+          </div>
+        </section>
+        <section class="collection" id="sets" aria-labelledby="set-title">
+          <div class="collection-name">
+            <h3 id="set-title">THS International Reception</h3>
+            <span>06 carousels</span>
+          </div>
+          <div class="albums">
+            <a
+              class="album"
+              href="https://www.instagram.com/p/DbqfkaIAkjI/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="1"
+              data-size="3"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-1-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-1-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>Arrival Day</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  3<span> slides</span></span
+                ></span
+              >
+            </a>
+            <a
+              class="album"
+              href="https://www.instagram.com/p/DcTCQ6UAp6-/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="3"
+              data-size="3"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-3-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-3-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>Arrival Days 2 & 3</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  3<span> slides</span></span
+                ></span
+              >
+            </a>
+            <a
+              class="album"
+              href="https://www.instagram.com/p/DcG6ChwAiHe/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="2"
+              data-size="4"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-2-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-2-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>Games & Quizzes</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  4<span> slides</span></span
+                ></span
+              >
+            </a>
+            <a
+              class="album"
+              href="https://www.instagram.com/p/DcalVXvAoML/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="4"
+              data-size="4"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-4-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-4-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>Osqvik & Karaoke</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  4<span> slides</span></span
+                ></span
+              >
+            </a>
+            <a
+              class="album"
+              href="https://www.instagram.com/p/DcggE_JgiFO/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="5"
+              data-size="6"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-5-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-5-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>Welcome Party</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  6<span> slides</span></span
+                ></span
+              >
+            </a>
+            <a
+              class="album"
+              href="https://www.instagram.com/p/Dd8lHRWgsA0/?img_index=1"
+              target="_blank"
+              rel="noopener"
+              data-set="6"
+              data-size="16"
+              aria-haspopup="dialog"
+            >
+              <span class="paper">
+                <img
+                  loading="lazy"
+                  src="assets/work/set-6-2-print.webp"
+                  alt=""
+                />
+                <img
+                  loading="lazy"
+                  src="assets/work/set-6-1-print.webp"
+                  alt=""
+                />
+              </span>
+              <span class="caption"
+                ><strong>The Final Banquet</strong
+                ><span class="amount"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#stack" />
+                  </svg>
+                  16<span> slides</span></span
+                ></span
+              >
+            </a>
+          </div>
+        </section>
+        <section class="collection" id="film" aria-labelledby="film-title">
+          <div class="collection-name">
+            <h3 id="film-title">Long-form editing</h3>
+            <span>01 film</span>
+          </div>
+          <a
+            class="feature"
+            data-player="film"
+            aria-haspopup="dialog"
+            href="https://drive.google.com/file/d/16VkJuesYGU7a1v8x4KRSd6BlCVs8OZED/view?usp=drive_link"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="still"
+              ><img
+                src="assets/work/film.webp"
+                alt=""
+                width="1280"
+                height="720"
+                loading="lazy"
+              /><span class="stamp"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#play" /></svg
+                >47:14</span
+              ></span
+            >
+            <span class="feature-copy"
+              ><strong>Sean Combs</strong>
+              <span
+                >A documentary edit weaving news coverage, interviews and
+                archival footage.</span
+              >
+              <span class="watch"
+                >Watch film
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#forward" /></svg
+              ></span>
+            </span>
+          </a>
+        </section>
+        <footer>
+          <a class="write" href="mailto:bhargavjoshie@gmail.com"
+            >bhargavjoshie@gmail.com
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out" /></svg
+          ></a>
+          <div class="location">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10.6" />
+              <ellipse cx="12" cy="12" rx="5" ry="10.6" />
+              <path d="M1 12h22M3 5.7q9 4.3 18 0M3 18.3q9-4.3 18 0" /></svg
+            >Stockholm, SE <time id="clock"></time>
+          </div>
+
+          <a class="to-top" href="#top"
+            >Back to intro
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <use href="#down" /></svg
+          ></a>
+        </footer>
+      </section>
+    </main>
+    <dialog id="viewer" aria-labelledby="project-title">
+      <div class="viewer-heading">
+        <h2 id="project-title"></h2>
+        <a class="source" target="_blank" rel="noopener"
+          ><span></span
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out" /></svg
+        ></a>
+        <button class="close" aria-label="Close project" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#cross" />
+          </svg>
+        </button>
+      </div>
+      <div class="media"></div>
+      <div class="slide-controls">
+        <button class="previous" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#forward" />
+          </svg>
+        </button>
+        <span role="status" aria-atomic="true"></span>
+        <button class="following" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#forward" />
+          </svg>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog id="chapters" aria-labelledby="cuts">
+      <div class="heading">
+        <h2 id="cuts">Intro.mp4</h2>
+        <button class="close" aria-label="Close chapters">
+          <svg viewBox="0 0 24 24"><use href="#cross" /></svg>
+        </button>
+      </div>
+      <div class="scenes">
+        <a data-time="0" href="assets/intro.mp4"
+          ><img src="assets/IMG_4992.JPG" alt="" /><span>Introduction</span
+          ><time>00:00</time></a
+        >
+        <a data-time="3" href="assets/intro.mp4#t=3"
+          ><img src="assets/timeline.webp" alt="" /><span>Timeline</span
+          ><time>00:03</time></a
+        >
+        <a data-time="7" href="assets/intro.mp4#t=7"
+          ><img src="assets/shorts.webp" alt="" /><span>Short-form</span
+          ><time>00:07</time></a
+        >
+        <a data-time="15.4" href="assets/intro.mp4#t=15.4"
+          ><img src="assets/logo.webp" alt="" /><span>Logo animation</span
+          ><time>00:15</time></a
+        >
+        <a data-time="19" href="assets/intro.mp4#t=19"
+          ><img src="assets/grade.webp" alt="" /><span>Color grading</span
+          ><time>00:19</time></a
+        >
+      </div>
+    </dialog>
+    <dialog id="about" aria-labelledby="bio">
+      <div class="heading">
+        <h2 id="bio">Bhargav Joshi</h2>
+        <button class="close" aria-label="Close about">
+          <svg viewBox="0 0 24 24"><use href="#cross" /></svg>
+        </button>
+      </div>
+      <div class="bio">
+        <img src="assets/IMG_4992.JPG" alt="Bhargav Joshi" />
+        <div>
+          <p>
+            I’m a photo and video editor based in Stockholm. I cut long-form
+            YouTube videos and short social clips, animate logos and work on
+            color grading.
+          </p>
+          <p>
+            Try the blue star on my camera to change the colors. For the grade
+            in the film itself, jump to 00:19.
+          </p>
+        </div>
+      </div>
+      <a class="email" href="mailto:bhargavjoshie@gmail.com"
+        >bhargavjoshie@gmail.com
+        <svg viewBox="0 0 24 24"><use href="#out" /></svg
+      ></a>
+    </dialog>
+    <noscript
+      ><a class="fallback" href="assets/intro.mp4"
+        >Watch intro · 00:26</a
+      ></noscript
+    >
+  </body>
+</html>

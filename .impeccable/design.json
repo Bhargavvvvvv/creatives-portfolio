@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T15:16:30Z",
+  "title": "Design System: Bhargav Joshi",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Camera black",
+        "canonical": "#151619",
+        "tonalRamp": [
+          "oklch(15% 0.0042 269)",
+          "oklch(26% 0.0102 269)",
+          "oklch(38% 0.0138 269)",
+          "oklch(49% 0.016 269)",
+          "oklch(61% 0.016 269)",
+          "oklch(72% 0.0128 269)",
+          "oklch(84% 0.0077 269)",
+          "oklch(95% 0.0029 269)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Timecode gray",
+        "canonical": "#66686c",
+        "tonalRamp": [
+          "oklch(15% 0.0023 264)",
+          "oklch(26% 0.0058 264)",
+          "oklch(38% 0.0077 264)",
+          "oklch(49% 0.009 264)",
+          "oklch(61% 0.009 264)",
+          "oklch(72% 0.0072 264)",
+          "oklch(84% 0.0043 264)",
+          "oklch(95% 0.0016 264)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Studio gray",
+        "canonical": "#f3f4f4",
+        "tonalRamp": [
+          "oklch(15% 0.0008 197)",
+          "oklch(26% 0.0019 197)",
+          "oklch(38% 0.0026 197)",
+          "oklch(49% 0.003 197)",
+          "oklch(61% 0.003 197)",
+          "oklch(72% 0.0024 197)",
+          "oklch(84% 0.0014 197)",
+          "oklch(95% 0.0005 197)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Cobalt ink",
+        "canonical": "#1246c8",
+        "tonalRamp": [
+          "oklch(15% 0.052 263)",
+          "oklch(26% 0.128 263)",
+          "oklch(38% 0.172 263)",
+          "oklch(49% 0.2 263)",
+          "oklch(61% 0.2 263)",
+          "oklch(72% 0.16 263)",
+          "oklch(84% 0.096 263)",
+          "oklch(95% 0.036 263)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Playhead red",
+        "canonical": "#fa4225",
+        "tonalRamp": [
+          "oklch(15% 0.0546 32)",
+          "oklch(26% 0.1344 32)",
+          "oklch(38% 0.1806 32)",
+          "oklch(49% 0.21 32)",
+          "oklch(61% 0.21 32)",
+          "oklch(72% 0.168 32)",
+          "oklch(84% 0.1008 32)",
+          "oklch(95% 0.0378 32)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Studio white",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(26% 0.0 0)",
+          "oklch(38% 0.0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0.0 0)",
+          "oklch(84% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      },
+      "cinema": {
+        "role": "neutral",
+        "displayName": "Cinema black",
+        "canonical": "#0d0e10",
+        "tonalRamp": [
+          "oklch(15% 0.0023 264)",
+          "oklch(26% 0.0058 264)",
+          "oklch(38% 0.0077 264)",
+          "oklch(49% 0.009 264)",
+          "oklch(61% 0.009 264)",
+          "oklch(72% 0.0072 264)",
+          "oklch(84% 0.0043 264)",
+          "oklch(95% 0.0016 264)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Dialog white",
+        "canonical": "#f8f8f7",
+        "tonalRamp": [
+          "oklch(15% 0.0008 107)",
+          "oklch(26% 0.0019 107)",
+          "oklch(38% 0.0026 107)",
+          "oklch(49% 0.003 107)",
+          "oklch(61% 0.003 107)",
+          "oklch(72% 0.0024 107)",
+          "oklch(84% 0.0014 107)",
+          "oklch(95% 0.0005 107)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "identity": {
+        "displayName": "Identity",
+        "purpose": "Bhargav’s name in the header."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "About and Get in touch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "The biography in About."
+      },
+      "readout": {
+        "displayName": "Readout",
+        "purpose": "Elapsed and total time."
+      },
+      "invitation": {
+        "displayName": "Invitation",
+        "purpose": "The handwritten Play intro cue."
+      }
+    },
+    "shadows": [
+      {
+        "name": "camera",
+        "value": "0 1.2vw 1.3vw #201b2921",
+        "purpose": "Drop shadow following the camera silhouette."
+      },
+      {
+        "name": "lcd",
+        "value": "inset 0 0 3cqw #07132280",
+        "purpose": "Viewfinder edge."
+      },
+      {
+        "name": "preview",
+        "value": "0 8px 20px #0002",
+        "purpose": "Scrubbing thumbnail."
+      },
+      {
+        "name": "dialog",
+        "value": "0 30px 90px #0004",
+        "purpose": "About and chapter dialogs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Camera, arrow and dialog movement."
+      },
+      {
+        "name": "camera",
+        "value": "0.65s",
+        "purpose": "Camera tilt and enlarged playback transition."
+      },
+      {
+        "name": "look",
+        "value": "0.25s",
+        "purpose": "Color treatment change."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "hide-clock",
+        "value": "1000px"
+      },
+      {
+        "name": "compact",
+        "value": "760px"
+      },
+      {
+        "name": "phone",
+        "value": "520px"
+      },
+      {
+        "name": "narrow",
+        "value": "380px"
+      },
+      {
+        "name": "short-height",
+        "value": "570px"
+      }
+    ],
+    "focus": {
+      "outline": "3px solid #1246c8",
+      "offset": "4px"
+    },
+    "backdropFilter": "blur(8px)"
+  },
+  "components": [
+    {
+      "name": "About",
+      "kind": "button",
+      "refersTo": "about",
+      "description": "Opens the biography.",
+      "html": "<button class=\"ds-about\" aria-haspopup=\"dialog\">About</button>",
+      "css": ".ds-about{border:0;background:none;color:var(--ink,#151619);font:700 clamp(15px,1.12vw,24px) Manrope,Arial,sans-serif;letter-spacing:-.03em;cursor:pointer;padding:10px 0}.ds-about:hover,.ds-about:active{color:var(--blue,#1246c8)}.ds-about:focus-visible{outline:3px solid var(--blue,#1246c8);outline-offset:4px}"
+    },
+    {
+      "name": "Get in touch",
+      "kind": "button",
+      "refersTo": "contact",
+      "description": "Desktop email link.",
+      "html": "<a class=\"ds-contact\" href=\"mailto:bhargavjoshie@gmail.com\">Get in touch<svg width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 20 20 4M4 4h16v16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\"/></svg></a>",
+      "css": ".ds-contact{border:0;background:none;color:var(--ink,#151619);font:700 clamp(15px,1.12vw,24px) Manrope,Arial,sans-serif;letter-spacing:-.03em;cursor:pointer;display:inline-flex;align-items:center;gap:1em;text-decoration:none;color:white;background:var(--ink,#151619);padding:.8em 1.24em;border-radius:4em;transition:background .25s}.ds-contact:hover,.ds-contact:active{background:var(--blue,#1246c8)}.ds-contact:focus-visible{outline:3px solid var(--blue,#1246c8);outline-offset:4px}.ds-contact svg{transition:transform .35s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-contact:hover svg{transform:translate(2px,-2px)}@media(prefers-reduced-motion:reduce){.ds-contact,.ds-contact svg{transition:none}}"
+    },
+    {
+      "name": "Play intro",
+      "kind": "button",
+      "refersTo": "invitation",
+      "description": "Points to the play key on the cover.",
+      "html": "<button class=\"ds-invite\"><span>Play intro</span><svg width=\"118\" height=\"69\" viewBox=\"0 0 143 84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 66C36 86 83 77 84 54C86 32 49 37 60 55C73 78 132 50 131 5\"/><path d=\"M113 24 131 3l8 24\"/></svg></button>",
+      "css": ".ds-invite{border:0;background:none;color:var(--ink,#151619);font:700 clamp(15px,1.12vw,24px) Manrope,Arial,sans-serif;letter-spacing:-.03em;cursor:pointer;display:inline-flex;align-items:flex-end;color:var(--blue,#1246c8);font:700 28px/1 Caveat,cursive}.ds-invite span{transform:rotate(-9deg)}.ds-invite:focus-visible{outline:3px solid var(--blue,#1246c8);outline-offset:4px}.ds-invite svg{transition:transform .45s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-invite:hover svg,.ds-invite:active svg{transform:translate(3px,-4px)}@media(prefers-reduced-motion:reduce){.ds-invite,.ds-invite svg{transition:none}}"
+    },
+    {
+      "name": "Play",
+      "kind": "button",
+      "refersTo": "transport",
+      "description": "Center control in the playback deck.",
+      "html": "<button class=\"ds-play\" aria-label=\"Play introduction\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3.8q0-2 1.8-1L21 11q1.6 1 0 2L6.8 21.2q-1.8 1-1.8-1Z\" fill=\"currentColor\"/></svg></button>",
+      "css": ".ds-play{border:0;background:none;color:var(--ink,#151619);font:700 clamp(15px,1.12vw,24px) Manrope,Arial,sans-serif;letter-spacing:-.03em;cursor:pointer;display:grid;place-items:center;min-height:44px;min-width:44px;transition:color .25s,transform .25s}.ds-play:hover{color:var(--blue,#1246c8)}.ds-play:active{transform:scale(.92)}.ds-play:focus-visible{outline:3px solid var(--blue,#1246c8);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-play{transition:none}}"
+    },
+    {
+      "name": "Timecode",
+      "kind": "custom",
+      "refersTo": "readout",
+      "description": "Elapsed and total time beside the chapter index.",
+      "html": "<span class=\"ds-time\"><span>00:00</span><i>/</i>00:26</span>",
+      "css": ".ds-time{display:inline-flex;align-items:center;gap:.65em;font:clamp(13px,1vw,20px) var(--mono,\"DM Mono\",monospace);color:var(--muted,#66686c)}.ds-time span{color:var(--ink,#151619)}.ds-time i{font-style:normal;color:#989a9b}"
+    },
+    {
+      "name": "Time ruler",
+      "kind": "input",
+      "refersTo": "timeline",
+      "description": "Scrub the introduction in hundredths of a second.",
+      "html": "<input class=\"ds-scrub\" type=\"range\" min=\"0\" max=\"26.417755\" step=\".01\" value=\"7\" aria-label=\"Seek introduction\">",
+      "css": ".ds-scrub{width:100%;height:54px;margin:0;cursor:ew-resize;appearance:none;background:repeating-linear-gradient(90deg,#626468 0 1px,transparent 1px 3.7854%) 0 21px/100% 13px no-repeat,repeating-linear-gradient(90deg,#a0a3a6 0 1px,transparent 1px .7571%) 0 28px/100% 6px no-repeat,linear-gradient(#ccd0d1,#ccd0d1) 0 39px/100% 2px no-repeat}.ds-scrub:hover,.ds-scrub:active{cursor:ew-resize}.ds-scrub:focus-visible{outline:2px solid var(--blue,#1246c8);outline-offset:5px}.ds-scrub::-webkit-slider-thumb{appearance:none;border:0;border-radius:0;background:var(--red,#fa4225);width:12px;height:31px;transform:translateY(7px);clip-path:polygon(0 0,100% 0,100% 28%,58% 45%,58% 100%,42% 100%,42% 45%,0 28%)}.ds-scrub::-moz-range-thumb{appearance:none;border:0;border-radius:0;background:var(--red,#fa4225);width:12px;height:31px;transform:translateY(7px);clip-path:polygon(0 0,100% 0,100% 28%,58% 45%,58% 100%,42% 100%,42% 45%,0 28%)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A personal MiniDV camcorder",
+    "overview": "A silver camcorder sits in a pool of studio light. A strip of tape carries Bhargav’s name. His portrait fills the flip-out LCD against the Stockholm skyline.\n\nThe camera doubles as the player. A handwritten arrow points to the play key. Press it and the same screen plays the introduction, with a precise timeline along the bottom of the page.",
+    "keyCharacteristics": [
+      "Brushed silver, worn tape and a blue star",
+      "A portrait framed by viewfinder markings",
+      "Compact controls at the edges of an open stage"
+    ],
+    "rules": [],
+    "dos": [
+      "Do keep the play arrow aligned with its key at every width.",
+      "Do preserve visible keyboard focus and the separate playback controls below the camera."
+    ],
+    "donts": [
+      "Don't cover the portrait with a central play button.",
+      "Don't run camera tilt, skyline drift or decorative animation when reduced motion is requested."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "cc03cd0ed350d38ce93c2674649be569af05a2eff83a34e7faf89c3e4a39d307"
+  }
+}
